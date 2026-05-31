@@ -51,6 +51,7 @@ class LifeInsurancePage {
   async enterEmail(email) {
     await this.emailInput.fill(email);
   }
+  //hello
 
   async enterPhone(phone) {
     await this.phoneInput.fill(phone);
